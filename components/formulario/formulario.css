@@ -1,0 +1,27 @@
+.cuadrado1{
+    border: 1px black solid;
+    height: 30rem;
+    width: 90%;
+    margin: auto;
+    margin-top: 2rem;
+    display: flex;
+}
+.cuadrado2{
+    width: 50rem;
+    height: 4rem;
+    border: 1px black solid;
+    margin-top: 1rem;
+   margin-left: 1rem;
+}
+.boton{
+    height: 4rem;
+    border: 1px black solid;
+    margin-top: 1rem;
+   margin-left: 1rem;
+   width: 15rem;
+   cursor: pointer;
+
+}
+.verde{
+   background-color: greenyellow;
+}
